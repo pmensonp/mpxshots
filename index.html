@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0b0c0e;--matte:#121316;--panel:#17191d;--line:#2a2d33;--gray:#8b919a;--cool:#b9bec6;--silver:#dfe3e8;--ink:#f2f4f6;--lime:#c8ff3e;--rec:#ff4d4d}
+:root{color-scheme:light;--bg:#ffffff;--matte:#f5f5f3;--panel:#ffffff;--line:#e5e5e2;--gray:#6b7078;--cool:#4a4f57;--silver:#0b0c0e;--ink:#0b0c0e;--lime:#c8ff3e;--green:#4f7f00;--rec:#ff4d4d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -20,9 +20,9 @@ h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.05;margin:0;letter-spac
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Inter,sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;transition:border-color .2s,box-shadow .2s}
-.btn:hover{border-color:var(--cool)}.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--silver);outline-offset:3px}
-.btn.lime{background:var(--lime);color:#0b0c0e;border-color:transparent;box-shadow:0 0 24px rgba(200,255,62,.25)}
-.btn.lime:hover{box-shadow:0 0 32px rgba(200,255,62,.45)}
+.btn:hover{border-color:var(--ink)}.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--silver);outline-offset:3px}
+.btn.lime{background:#0b0c0e;color:#fff;border-color:#0b0c0e}
+.btn.lime:hover{background:#24272c;border-color:#24272c}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);display:inline-block}
 .sec{padding:96px 0}.sec h2{font-size:clamp(32px,4.4vw,52px)}
 .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}.head p{color:var(--cool);margin:0;max-width:30em}
@@ -33,11 +33,11 @@ a{color:inherit;text-decoration:none}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:10;background:rgba(11,12,14,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
 .logo{display:flex;align-items:center;gap:10px;font:800 17px Sora,sans-serif;letter-spacing:.04em}
 .logo svg{width:28px;height:28px}
-.logo b{color:var(--lime)}
+.logo .mk{display:inline-flex;align-items:center;background:#0b0c0e;color:#fff;border-radius:8px;padding:3px 8px}.logo .mk b{color:var(--lime)}
 .links{display:flex;gap:28px;color:var(--cool);font-size:14px}
 .links a:hover{color:var(--ink)}
 nav .btn{min-height:40px;padding:0 18px;font-size:14px}
@@ -46,28 +46,28 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 <nav>
   <div class="wrap">
     <a class="logo" href="#top" aria-label="MPX SHOTS home">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="#dfe3e8" stroke-width="1.5"/><path d="M8 22V10l8 8 8-8v12" fill="none" stroke="#dfe3e8" stroke-width="2.2" stroke-linejoin="round"/></svg>
-      MP<b>X</b> SHOTS
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="#0b0c0e" stroke-width="1.5"/><path d="M8 22V10l8 8 8-8v12" fill="none" stroke="#0b0c0e" stroke-width="2.2" stroke-linejoin="round"/></svg>
+      <span class="mk">MP<b>X</b></span> SHOTS
     </a>
-    <div class="links"><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#programs">Programs &amp; partners</a><a href="https://trainmpx.com">MPX Training</a><a href="https://instagram.com/mpxshots">@mpxshots</a></div>
+    <div class="links"><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#programs">Programs &amp; partners</a><a href="#gear">Gear</a><a href="https://trainmpx.com">MPX Training</a><a href="https://instagram.com/mpxshots">@mpxshots</a></div>
     <a class="btn lime" href="#book">Book a game</a>
   </div>
 </nav>
 
 <style>
-.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(1200px 600px at 75% 40%,#1d2026 0%,var(--bg) 60%)}
-.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.35;mask-image:radial-gradient(700px 500px at 70% 45%,#000,transparent)}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(1200px 600px at 75% 40%,#f3f4f1 0%,var(--bg) 60%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;opacity:.6;mask-image:radial-gradient(700px 500px at 70% 45%,#000,transparent)}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:40px;min-height:min(86vh,760px);padding-block:56px}
-.tag{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--cool);font-size:13px;background:rgba(23,25,29,.6)}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--cool);font-size:13px;background:rgba(255,255,255,.8)}
 .hero h1{font-size:clamp(40px,6vw,74px);margin:22px 0 18px;font-weight:800}
-.hero h1 span{color:var(--lime)}
+.hero h1 span{background:linear-gradient(transparent 60%,var(--lime) 60%,var(--lime) 92%,transparent 92%)}
 .hero p{color:var(--cool);font-size:17px;max-width:30em;margin:0 0 28px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.vf{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;justify-self:center;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0e0f12}
+.vf{position:relative;aspect-ratio:4/5;max-width:520px;width:100%;justify-self:center;border-radius:24px;overflow:hidden;border:1px solid #0b0c0e;background:#0e0f12;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
 .vf svg.scene{position:absolute;inset:0;width:100%;height:100%}
-.corner{position:absolute;width:34px;height:34px;border:2px solid var(--silver);opacity:.85}
+.corner{position:absolute;width:34px;height:34px;border:2px solid #dfe3e8;opacity:.85}
 .c1{top:18px;left:18px;border-right:0;border-bottom:0}.c2{top:18px;right:18px;border-left:0;border-bottom:0}.c3{bottom:18px;left:18px;border-right:0;border-top:0}.c4{bottom:18px;right:18px;border-left:0;border-top:0}
-.hud{position:absolute;left:22px;right:22px;display:flex;justify-content:space-between;font:600 12px Inter,sans-serif;color:var(--silver)}
+.hud{position:absolute;left:22px;right:22px;display:flex;justify-content:space-between;font:600 12px Inter,sans-serif;color:#dfe3e8}
 .hud.top{top:62px}.hud.bot{bottom:62px}
 .rec{display:flex;align-items:center;gap:8px}.rec i{width:9px;height:9px;border-radius:50%;background:var(--rec);animation:blink 1.2s steps(2) infinite}
 @keyframes blink{50%{opacity:.2}}
@@ -78,7 +78,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="tag"><span class="dot"></span> Preseason pricing · Book before the season starts · Austin, TX</span>
+      <span class="tag"><span class="dot"></span> Now booking spring season · Austin, TX</span>
       <h1>We film the game.<br><span>You get the tape.</span></h1>
       <p>Premium lacrosse highlight tapes, shot at your games. Our crew stays locked on your player from the sideline, then cuts a cinematic tape and a short version built for social.</p>
       <div class="cta">
@@ -120,8 +120,8 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 <style>
 .how{background:var(--matte);border-bottom:1px solid var(--line)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.step{padding:28px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,var(--panel),var(--matte))}
-.step .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);font:700 16px Sora,sans-serif;color:var(--lime);margin-bottom:18px;background:#1e2126}
+.step{padding:28px;border:1px solid var(--line);border-radius:20px;background:#fff}
+.step .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;border:1px solid var(--line);font:700 16px Sora,sans-serif;color:var(--lime);margin-bottom:18px;background:#0b0c0e}
 .step h3{font-size:21px;margin-bottom:8px}
 .step p{margin:0;color:var(--cool)}
 @media(max-width:860px){.steps{grid-template-columns:1fr}}
@@ -137,27 +137,27 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 @media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{position:relative;padding:30px 26px 26px;border:1px solid var(--line);border-radius:22px;background:var(--panel);display:flex;flex-direction:column;gap:14px}
-.card.hot{border-color:rgba(200,255,62,.55);background:linear-gradient(180deg,#1f2227,var(--panel));box-shadow:0 0 40px rgba(200,255,62,.08)}
-.card .badge{position:absolute;top:18px;right:18px;font-size:12px;color:var(--bg);background:var(--lime);padding:3px 10px;border-radius:999px;font-weight:600}
+.card.hot{border-color:#0b0c0e;box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+.card .badge{position:absolute;top:18px;right:18px;font-size:12px;color:#0b0c0e;background:var(--lime);padding:3px 10px;border-radius:999px;font-weight:600}
 .card small{color:var(--gray);font-size:13px}
 .card h3{font-size:22px}
-.card .amt{font:800 36px Sora,sans-serif}
+.card .games{font:800 44px Sora,sans-serif;line-height:1}.card .games small{display:block;font:500 14px Inter,sans-serif;margin-top:6px;color:var(--gray)}
 .card .amt small{font:500 14px Inter,sans-serif;margin-left:6px}
 .card ul{margin:0;padding:0;list-style:none;color:var(--cool);font-size:15px;display:grid;gap:8px}
-.card li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lime);margin-right:10px;vertical-align:2px}
+.card li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#0b0c0e;margin-right:10px;vertical-align:2px}
 .card .btn{margin-top:auto;justify-content:center}
 .note{color:var(--gray);font-size:14px;margin-top:18px;max-width:60em}
-.song{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(90deg,#1c1f24,var(--panel))}
-.pre{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px;border:1px dashed var(--line);border-radius:22px}.pre>div{flex:1 1 380px}.pre .k{font-size:13px;color:var(--lime)}.pre h3{font-size:24px;margin:6px 0 8px}.pre p{margin:0;color:var(--cool)}
-.song>div{flex:1 1 380px}.song .k{font-size:13px;color:var(--lime)}.song h3{font-size:24px;margin:6px 0 8px}.song p{margin:0;color:var(--cool)}
+.song{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--matte)}
+.pre{margin-top:16px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:28px;border:1px dashed var(--line);border-radius:22px}.pre>div{flex:1 1 380px}.pre .k{font-size:13px;color:var(--green);font-weight:600}.pre h3{font-size:24px;margin:6px 0 8px}.pre p{margin:0;color:var(--cool)}
+.song>div{flex:1 1 380px}.song .k{font-size:13px;color:var(--green);font-weight:600}.song h3{font-size:24px;margin:6px 0 8px}.song p{margin:0;color:var(--cool)}
 @media(max-width:860px){.cards{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="packages">
   <div class="wrap">
-    <div class="head"><h2>Pick your games.</h2><p>The more games you book, the less each one costs. Got a big season? Pick the games that matter and we’ll be there.</p></div>
+    <div class="head"><h2>Pick your games.</h2><p>The more games you book, the less each one costs. Pick the games that matter and we’ll be there. Your price comes with your booking confirmation.</p></div>
     <div class="cards" id="packs"></div>
-    <div class="song"><div><span class="k">Your song, your tape</span><h3>Pick the song. We cut the tape to it.</h3><p>Send us the song your player wants. If it’s sold on iTunes, we buy it and edit the highlight to the beat. Clean versions only. Included with every pack, +$25 on a single game.</p></div><a class="btn lime" href="#book" data-pk="6-Game Pack">Book a pack</a></div>
-    <div class="pre"><div><span class="k">Preseason deal</span><h3>Lock in your games before the season.</h3><p>Preseason prices hold for the whole season. Send your player’s schedule and the games you want, and we reserve the crew. Bringing teammates? Book together for one camera and a team rate.</p></div><a class="btn" href="#book" data-pk="Not sure yet">Send my schedule</a></div>
+    <div class="song"><div><span class="k">Your song, your tape</span><h3>Pick the song. We cut the tape to it.</h3><p>Send us the song your player wants. If it’s sold on iTunes, we buy it and edit the highlight to the beat. Clean versions only. Included with every pack.</p></div><a class="btn lime" href="#book" data-pk="6-Game Pack">Book a pack</a></div>
+    <div class="pre"><div><span class="k">Preseason deal</span><h3>Lock in your games before the season.</h3><p>Book early and your rate holds for the whole season. Send your player’s schedule and the games you want, and we reserve the crew. Bringing teammates? Book together for one camera and a team rate.</p></div><a class="btn" href="#book" data-pk="Not sure yet">Send my schedule</a></div>
     <p class="note">By booking, you OK MPX SHOTS using clips from your games in our own highlight content. We only ever show first name, number, team and class year, and a tape goes public only with a parent’s OK.</p>
   </div>
 </section>
@@ -166,7 +166,7 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 .programs{background:var(--matte);border-block:1px solid var(--line)}
 .prog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .pc{padding:28px;border:1px solid var(--line);border-radius:20px;background:var(--panel);display:flex;flex-direction:column;gap:12px}
-.pc .k{font-size:13px;color:var(--lime)}
+.pc .k{font-size:13px;color:var(--green);font-weight:600}
 .pc h3{font-size:22px}
 .pc ul{margin:0;padding-left:18px;color:var(--cool);display:grid;gap:6px}
 .pc .btn{margin-top:auto;justify-content:center}
@@ -180,18 +180,18 @@ nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 </section>
 
 <style>
-.book{background:radial-gradient(900px 400px at 50% 0,#1b1e23,var(--bg) 70%)}
+.book{background:radial-gradient(900px 400px at 50% 0,#f3f4f1,var(--bg) 70%)}
 .bk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
 .bk>div>p{color:var(--cool);margin:16px 0 0}
 .contact{margin-top:24px;display:grid;gap:8px;color:var(--cool)}
 .contact a{color:var(--ink)}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--panel)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--panel);box-shadow:0 20px 50px -30px rgba(0,0,0,.25)}
 .f{display:grid;gap:6px}.f.w{grid-column:1/-1}
 .f label{font-size:13px;color:var(--cool)}
-input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#101114;color:var(--ink);font:16px Inter,sans-serif}
+input,select,textarea{width:100%;min-height:48px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:16px Inter,sans-serif}
 textarea{min-height:96px;resize:vertical}
 .chk{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;color:var(--cool);font-size:14px}
-.chk input{width:22px;min-height:22px;height:22px;accent-color:var(--lime);margin-top:2px;flex:none}
+.chk input{width:22px;min-height:22px;height:22px;accent-color:#0b0c0e;margin-top:2px;flex:none}
 form .btn{grid-column:1/-1;justify-content:center}
 #msg{grid-column:1/-1;min-height:22px;color:var(--cool);font-size:15px;margin:0}
 @media(max-width:860px){.bk{grid-template-columns:1fr;gap:28px}form{grid-template-columns:1fr;padding:20px}}
@@ -230,9 +230,30 @@ form .btn{grid-column:1/-1;justify-content:center}
 </section>
 
 <style>
+.gear{border-top:1px solid var(--line)}
+.gg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gg a{display:block}.gg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;display:block;background:var(--matte);transition:transform .3s}
+.gg a:hover img{transform:scale(1.02)}
+.gg span{display:block;margin-top:10px;font:600 15px Inter,sans-serif}
+@media(max-width:860px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec gear" id="gear">
+  <div class="wrap">
+    <div class="head"><h2>MPX gear.</h2><p>Hoodies, tees and hats for players and parents on the sideline.</p></div>
+    <div class="gg">
+      <a href="https://mpxlacrosse.com/#shop"><img src="img/merch-hoodie.jpg" alt="MPX hoodie" loading="lazy"><span>Hoodie</span></a>
+      <a href="https://mpxlacrosse.com/#shop"><img src="img/merch-tee.jpg" alt="MPX tee" loading="lazy"><span>Tee</span></a>
+      <a href="https://mpxlacrosse.com/#shop"><img src="img/merch-youth-tee.jpg" alt="MPX youth tee" loading="lazy"><span>Youth tee</span></a>
+      <a href="https://mpxlacrosse.com/#shop"><img src="img/merch-dad-hat.jpg" alt="MPX dad hat" loading="lazy"><span>Dad hat</span></a>
+    </div>
+    <div class="cta" style="margin-top:28px"><a class="btn lime" href="https://mpxlacrosse.com/#shop">Shop MPX gear</a></div>
+  </div>
+</section>
+
+<style>
 .train{border-top:1px solid var(--line);background:var(--matte)}
 .train .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding-block:56px}
-.train h2{font-size:clamp(26px,3.4vw,38px)}.train h2 span{color:var(--lime)}.train p{color:var(--cool);margin:10px 0 0;max-width:34em}
+.train h2{font-size:clamp(26px,3.4vw,38px)}.train h2 span{background:linear-gradient(transparent 60%,var(--lime) 60%,var(--lime) 92%,transparent 92%)}.train p{color:var(--cool);margin:10px 0 0;max-width:34em}
 </style>
 <section class="train">
   <div class="wrap">
@@ -253,13 +274,13 @@ footer p{margin:4px 0}
 <footer>
   <div class="wrap">
     <div>
-      <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true" style="width:26px;height:26px"><circle cx="16" cy="16" r="15" fill="none" stroke="#dfe3e8" stroke-width="1.5"/><path d="M8 22V10l8 8 8-8v12" fill="none" stroke="#dfe3e8" stroke-width="2.2" stroke-linejoin="round"/></svg>MP<b>X</b> SHOTS</a>
+      <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true" style="width:26px;height:26px"><circle cx="16" cy="16" r="15" fill="none" stroke="#0b0c0e" stroke-width="1.5"/><path d="M8 22V10l8 8 8-8v12" fill="none" stroke="#0b0c0e" stroke-width="2.2" stroke-linejoin="round"/></svg><span class="mk">MP<b>X</b></span> SHOTS</a>
       <p style="margin-top:12px;max-width:28em">An MPX Lacrosse brand. Game film and highlight tapes for players, teams and programs in Austin, TX.</p>
     </div>
     <div>
       <h3>The MPX family</h3>
       <p><a href="https://trainmpx.com">MPX Training</a>: 1-on-1 and group lessons</p>
-      <p><a href="https://mpxlacrosse.com">MPX Lacrosse</a>: the MPX ball</p>
+      <p><a href="https://mpxlacrosse.com">MPX Lacrosse</a>: gear and apparel</p>
     </div>
     <div>
       <h3>Contact</h3>
@@ -281,12 +302,12 @@ footer p{margin:4px 0}
   document.getElementById('steps').innerHTML=steps.map(([t,d],i)=>`<div class="step"><div class="n">${i+1}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
 
   const packs=[
-    ['Highlight Tape','$300','one game',['Filmed at your game','60\u201390s highlight tape','15\u201330s social cut','Your song +$25'],false,'Highlight Tape','Book this game'],
-    ['3-Game Pack','$750','$250 a game \u00b7 save $150',['3 games filmed','Social cut after each game','Full highlight tape at the end','Cut to your player\u2019s song'],false,'3-Game Pack','Book 3 games'],
-    ['6-Game Pack','$1,350','$225 a game \u00b7 save $450',['Half the season covered','Social cut after each game','Mid-season and final highlight tapes','Cut to your player\u2019s song'],true,'6-Game Pack','Book 6 games'],
-    ['10-Game Recruiting Pack','$2,000','$200 a game \u00b7 save $1,000',['Built for juniors and sophomores','Social cut after each game','Recruiting-ready final tape','Cut to your player\u2019s song','Priority crew on your big games'],false,'10-Game Recruiting Pack','Book 10 games']
+    ['Highlight Tape','1','game',['Filmed at your game','60\u201390s highlight tape','15\u201330s social cut','Add your player\u2019s song'],false,'Highlight Tape','Book this game'],
+    ['3-Game Pack','3','games \u00b7 lower price per game',['3 games filmed','Social cut after each game','Full highlight tape at the end','Cut to your player\u2019s song'],false,'3-Game Pack','Book 3 games'],
+    ['6-Game Pack','6','games \u00b7 half the season',['Half the season covered','Social cut after each game','Mid-season and final highlight tapes','Cut to your player\u2019s song'],true,'6-Game Pack','Book 6 games'],
+    ['10-Game Recruiting Pack','10','games \u00b7 best price per game',['Built for juniors and sophomores','Social cut after each game','Recruiting-ready final tape','Cut to your player\u2019s song','Priority crew on your big games'],false,'10-Game Recruiting Pack','Book 10 games']
   ];
-  document.getElementById('packs').innerHTML=packs.map(([n,p,u,l,h,k,b])=>`<div class="card${h?' hot':''}">${h?'<span class="badge">Most popular</span>':''}<h3>${n}</h3><div class="amt">${p.startsWith('$')?p:`<span style="font-size:24px">${p}</span>`}${u?`<small>${u}</small>`:''}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${h?' lime':''}" href="#book" data-pk="${esc(k)}">${b}</a></div>`).join('');
+  document.getElementById('packs').innerHTML=packs.map(([n,p,u,l,h,k,b])=>`<div class="card${h?' hot':''}">${h?'<span class="badge">Most popular</span>':''}<h3>${n}</h3><div class="games">${p}${u?`<small>${u}</small>`:''}</div><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${h?' lime':''}" href="#book" data-pk="${esc(k)}">${b}</a></div>`).join('');
 
   const prog=[
     ['Official media partner','Leagues',['Neutral coverage of both teams','Every team featured','Highlight reels and weekly recaps','We can run your league\u2019s social','Registration and promo videos'],'Request a proposal','League partnership'],
